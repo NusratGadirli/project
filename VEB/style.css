@@ -1,0 +1,36 @@
+body {
+    background-color: yellow;
+    background-image: url("images.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+    background-position: center;
+}
+
+.boyuk {
+    background-color: red;
+    width: 600px;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.kicik {
+    background-color: blue;
+    width: 80px;
+    height: 80px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+}
